@@ -8,6 +8,10 @@ body {
     font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
+p {
+    font-size: 18px;
+}
+
 button {
     background-color: yellow;
     padding: 2vh;
@@ -17,16 +21,21 @@ button:hover {
     transform: scale(1.05);
 }
 
+.outline {
+    background: transparent;
+    color: inherit;
+}
+
 #tree {
     position: relative;
-    width:fit-content;
+    width: fit-content;
     margin: 16px auto;
 }
 
-#treeImage {
+#treeImg {
     display: block;
     width: 300px;
-    max-width: 80wv;
+    max-width: 80vw;
     height: auto;
 }
 
