@@ -8,8 +8,11 @@
     </head>
     <body>
         <h1>Send me messages with cats!</h1>
-        <p id="count">0 messages</p>
-        <p id="hint" hidden>tap the tree where you want your cat!</p>
+        <p id="count">0 cats</p>
+        <p id="hint" hidden>Tap the tree where you want your cat!</p>
+        <div id="tree">
+            <img id="treeImg" src="tree.png" alt="christmas tree">
+        </div>
         <dialog id="writeBox">
             <form id="form">
                 <h2>Send me a message!</h2>
@@ -20,28 +23,25 @@
                     <label><input type="radio" name="cat" value="cat3.png" checked><img src="cat3.png" alt="Cat 3"></label>
                 </div>
 
-                <label for="nameInput">your name</label>
+                <label for="nameInput">Your name</label>
                 <input id="nameInput" type="text" maxlength="30" required>
 
-                <label for="messageInput">your message</label>
+                <label for="messageInput">Your message</label>
                 <textarea id="messageInput" maxlength="200" rows="4" required></textarea>
 
-                <p class="note">everyone who visits this page can read your message</p>
+                <p class="note">Everyone who visits this page can read your message</p>
 
-                <button type="submit">hang cat on tree wait that sounds so wrong</button>
-                <button type="button" id="formCancel" class="outline">dont do it</button>
+                <button type="submit">Hang cat on tree.. wait that sounds so wrong</button>
+                <button type="button" id="formCancel" class="outline">Dont do it</button>
             </form>
         </dialog>
-        <div id="tree">
-            <img id="treeImg" src="tree.png" alt="christmas tree">
-        </div>
-        <button id="hangButton">leave me a cat!</button>
+        <button id="hangButton">Leave me a cat!</button>
         <button id="cancelButton" class="outline" hidden>cancel</button>
         <dialog id="readBox">
-            <img id="readCat" alt="" width="80">
+            <img id="readCat" alt="" width="300px">
             <p id="readMessage"></p>
             <p id="readName" class="note"></p>
-            <button id="closeButton" class="outline"></button>
+            <button id="closeButton" class="outline">x</button>
         </dialog>
     <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
     <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>

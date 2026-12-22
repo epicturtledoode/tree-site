@@ -26,6 +26,10 @@ button:hover {
     color: inherit;
 }
 
+#readCat {
+    width: 30%;
+}
+
 #tree {
     position: relative;
     width: fit-content;
@@ -34,7 +38,7 @@ button:hover {
 
 #treeImg {
     display: block;
-    width: 300px;
+    width: 350px;
     max-width: 80vw;
     height: auto;
 }
@@ -43,10 +47,35 @@ button:hover {
     outline: 3px dashed gold;
 }
 
+#picker {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 8px;
+}
 
+#picker input {
+    position: absolute;
+    opacity: 0;
+}
+
+#picker img{
+    object-fit: contain;
+    border: 3px solid transparent;
+    height: 250px;
+    cursor: pointer;
+}
+
+#picker input:checked+img{
+    border-color: green;
+    background: beige;
+}
+
+.note {
+    font-style: italic;
+}
 .cat {
     position: absolute;
-    width: 10%;
+    width: 30%;
     transform: translate(-50%,-50%);
 }
 

@@ -52,7 +52,7 @@ function showCat(cat) {
     tree.appendChild(image);
 
     catCount = catCount + 1;
-    count.textContent = "cats: " + catCount;
+    count.textContent = "Cats: " + catCount;
 };
 
 notebook.on("child_added", function (snapshot) {
