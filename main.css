@@ -44,16 +44,16 @@ button:hover {
 }
 
 
-.gift {
+.cat {
     position: absolute;
     width: 10%;
     transform: translate(-50%,-50%);
 }
 
-.gift:hover {
+.cat:hover {
     transform: translate(-50%,-50%) scale(1.2);
 }
 
-#tree.placing.gift {
+#tree.placing.cat {
     pointer-events: none;
 }

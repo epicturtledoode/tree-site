@@ -3,21 +3,21 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
-        <title>Gifting tree</title>
+        <title>Cat tree</title>
         <link rel="stylesheet" href="main.css">
     </head>
     <body>
         <h1>Send me messages with cats!</h1>
         <p id="count">0 messages</p>
-        <p id="hint" hidden>tap the tree where you want your gift!</p>
+        <p id="hint" hidden>tap the tree where you want your cat!</p>
         <dialog id="writeBox">
             <form id="form">
                 <h2>Send me a message!</h2>
                 <p>Pick a cat:</p>
                 <div id="picker">
-                    <label><input type="radio" name="gift" value="gift1.png" checked><img src="gift1.png" alt="Cat 1"></label>
-                    <label><input type="radio" name="gift" value="gift2.png" checked><img src="gift2.png" alt="Cat 2"></label>
-                    <label><input type="radio" name="gift" value="gift3.png" checked><img src="gift3.png" alt="Cat 3"></label>
+                    <label><input type="radio" name="cat" value="cat1.png" checked><img src="cat1.png" alt="Cat 1"></label>
+                    <label><input type="radio" name="cat" value="cat2.png" checked><img src="cat2.png" alt="Cat 2"></label>
+                    <label><input type="radio" name="cat" value="cat3.png" checked><img src="cat3.png" alt="Cat 3"></label>
                 </div>
 
                 <label for="nameInput">your name</label>
@@ -35,10 +35,10 @@
         <div id="tree">
             <img id="treeImg" src="tree.png" alt="christmas tree">
         </div>
-        <button id="hangButton">leave me a gift!</button>
+        <button id="hangButton">leave me a cat!</button>
         <button id="cancelButton" class="outline" hidden>cancel</button>
         <dialog id="readBox">
-            <img id="readGift" alt="" width="80">
+            <img id="readCat" alt="" width="80">
             <p id="readMessage"></p>
             <p id="readName" class="note"></p>
             <button id="closeButton" class="outline"></button>
