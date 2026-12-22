@@ -99,20 +99,25 @@ button:hover {
     padding: 0;
 }
 
+.about.minimized > :not(.header) {
+    display: none;
+}
+
+#toggle-about {
+    border: none;
+    color: yellow;
+    cursor: pointer;
+}
+
 .header {
     background-color: blue;
     color: white;
-    cursor: grab;
     display:flex;
     justify-content: space-between;
     user-select: none;
     align-items: center;
     padding-left: 10px;
     font-style: italic;
-}
-
-.header:active {
-    cursor:grabbing
 }
 
 .about-content {

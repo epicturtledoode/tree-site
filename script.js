@@ -30,10 +30,14 @@ const readMessage = document.getElementById("readMessage");
 const readName = document.getElementById("readName");
 const closeButton = document.getElementById("closeButton");
 
+const aboutWindow = document.getElementById("about");
+const toggleButton = document.getElementById("toggle-about");
+
 let tapX = 0;
 let tapY = 0;
 let catCount = 0;
 let placing = false;
+
 
 function showCat(cat) {
     const image = document.createElement("img");
@@ -42,7 +46,7 @@ function showCat(cat) {
     image.style.left = cat.x + "%";
     image.style.top = cat.y + "%";
 
-    image.addEventListener("click", function () {
+    image.addEventListener("click", () => {
         readCat.src = cat.picture;
         readMessage.textContent = cat.message;
         readName.textContent = "from " + cat.name;
@@ -104,10 +108,15 @@ form.addEventListener("submit", function (event) {
     writeBox.close();
 });
 
-formCancel.addEventListener("click", function () {
+toggleButton.addEventListener("click", () => {
+    const isMinimized = aboutWindow.classList.toggle("minimized")
+    toggleButton.textContent = isMinimized ? "[-]" : "[x]";
+})
+
+formCancel.addEventListener("click", () => {
     writeBox.close();
 })
 
-closeButton.addEventListener("click", function () {
+closeButton.addEventListener("click", () => {
     readBox.close();
 })
