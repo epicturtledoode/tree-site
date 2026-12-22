@@ -41,7 +41,20 @@
             <img id="readCat" alt="" width="300px">
             <p id="readMessage"></p>
             <p id="readName" class="note"></p>
-            <button id="closeButton" class="outline">x</button>
+            <button id="closeButton" class="outline">&times;</button>
+        </dialog>
+
+        <dialog class="about" open>
+            <div class="header">
+                <span>About the cats</span>
+                <button id="toggle-about" class="outline">&times;</button>
+            </div>
+            <div class="about-content">
+                <p>Dapper Cat:</p>
+                <p>Ginger Cat:</p>
+                <p>Rat Cat:</p>
+            </div>
+
         </dialog>
     <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
     <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>

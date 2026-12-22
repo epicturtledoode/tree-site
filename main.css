@@ -30,6 +30,7 @@ button:hover {
     width: 30%;
 }
 
+
 #tree {
     position: relative;
     width: fit-content;
@@ -85,4 +86,37 @@ button:hover {
 
 #tree.placing.cat {
     pointer-events: none;
+}
+
+.about {
+    position: fixed;
+    inset: auto;
+    top: 100px;
+    left: 100px;
+    margin: 0;
+    width: 300px;
+    border: 1px solid black;
+    padding: 0;
+}
+
+.header {
+    background-color: blue;
+    color: white;
+    cursor: grab;
+    display:flex;
+    justify-content: space-between;
+    user-select: none;
+    align-items: center;
+    padding-left: 10px;
+    font-style: italic;
+}
+
+.header:active {
+    cursor:grabbing
+}
+
+.about-content {
+    padding: 10px;
+    padding-top: 0px;
+    text-align: left;
 }
